@@ -1,0 +1,1031 @@
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 0;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  animation: fadeIn 0.6s ease-out;
+}
+
+.dark-mode .card {
+  background: #2a2a3e;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.dark-mode .card:hover {
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.card-header {
+  padding: 25px 25px 20px;
+  border-bottom: 2px solid #f0f0f0;
+  background: linear-gradient(to right, rgba(102, 126, 234, 0.05), transparent);
+}
+
+.dark-mode .card-header {
+  border-bottom-color: #444;
+  background: linear-gradient(to right, rgba(102, 126, 234, 0.1), transparent);
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #333;
+}
+
+.dark-mode .card-header h2 {
+  color: #fff;
+}
+
+.platform-icon {
+  font-size: 2rem;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.card-content {
+  padding: 25px;
+  animation: slideUp 0.6s ease-out;
+}
+
+.error-text {
+  color: #ff6b6b;
+  text-align: center;
+  padding: 20px;
+  font-weight: 500;
+}
+
+.chart-container {
+  margin: 25px 0;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  animation: slideUp 0.6s ease-out;
+}
+
+.dark-mode .chart-container {
+  background: #1a1a2e;
+}
+
+.chart-title {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 0 0 15px 0;
+  font-weight: 600;
+}
+
+.dark-mode .chart-title {
+  color: #fff;
+}
+
+/* GitHub Card */
+.github-card {
+  border-top: 4px solid #333;
+}
+
+.dark-mode .github-card {
+  border-top-color: #667eea;
+}
+
+.avatar-section {
+  text-align: center;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #333;
+  transition: all 0.3s ease;
+  animation: slideDown 0.6s ease-out;
+}
+
+.dark-mode .avatar {
+  border-color: #667eea;
+}
+
+.avatar:hover {
+  transform: scale(1.15) rotate(5deg);
+  box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat-item {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.dark-mode .stat-item {
+  background: #1a1a2e;
+}
+
+.stat-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.dark-mode .stat-label {
+  color: #aaa;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+  animation: countUp 0.6s ease-out;
+}
+
+.dark-mode .stat-value {
+  color: #fff;
+}
+
+.github-highlight {
+  color: #333;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* LeetCode Card */
+.leetcode-card {
+  border-top: 4px solid #ffc01e;
+}
+
+.total-solved {
+  background: linear-gradient(135deg, #ffc01e 0%, #ffb800 100%);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+  animation: slideDown 0.6s ease-out;
+}
+
+.big-number {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+  animation: slideDown 0.6s ease-out 0.2s both;
+}
+
+.small-text {
+  font-size: 0.95rem;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+.difficulty-breakdown {
+  margin-bottom: 25px;
+}
+
+.difficulty-item {
+  margin-bottom: 18px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .difficulty-item {
+  background: #1a1a2e;
+}
+
+.difficulty-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 3px 10px rgba(102, 126, 234, 0.1);
+}
+
+.difficulty-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.difficulty-label {
+  color: #666;
+}
+
+.dark-mode .difficulty-label {
+  color: #aaa;
+}
+
+.difficulty-count {
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.dark-mode .difficulty-count {
+  color: #fff;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dark-mode .progress-bar {
+  background: #444;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.section-divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 25px 0;
+}
+
+.dark-mode .section-divider {
+  background: #444;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  color: #333;
+  margin: 0 0 15px 0;
+  font-weight: 600;
+}
+
+.dark-mode .section-title {
+  color: #fff;
+}
+
+.stats-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.contest-highlight {
+  color: #ffc01e;
+}
+
+.contest-section .stat-item {
+  background: #fffbf0;
+}
+
+.dark-mode .contest-section .stat-item {
+  background: #1a1a2e;
+}
+
+.ranking-item {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .ranking-item {
+  background: #1a1a2e;
+}
+
+.ranking-item:hover {
+  box-shadow: 0 3px 10px rgba(102, 126, 234, 0.1);
+  transform: translateX(3px);
+}
+
+.ranking-label {
+  color: #666;
+  font-weight: 500;
+}
+
+.dark-mode .ranking-label {
+  color: #aaa;
+}
+
+.ranking-value {
+  color: #333;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.dark-mode .ranking-value {
+  color: #fff;
+}
+
+/* Codeforces Card */
+.codeforces-card {
+  border-top: 4px solid #ff5500;
+}
+
+.handle-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.handle-name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+  animation: slideDown 0.6s ease-out;
+}
+
+.dark-mode .handle-name {
+  color: #fff;
+}
+
+.rating-box {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid #ff5500;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 25px;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .rating-box {
+  background: #1a1a2e;
+}
+
+.rating-box:hover {
+  box-shadow: 0 5px 15px rgba(255, 85, 0, 0.1);
+}
+
+.rating-main {
+  padding-right: 20px;
+  border-right: 1px solid #e0e0e0;
+}
+
+.dark-mode .rating-main {
+  border-right-color: #444;
+}
+
+.rating-secondary {
+  padding-left: 20px;
+}
+
+.rating-label {
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.dark-mode .rating-label {
+  color: #aaa;
+}
+
+.rating-number {
+  font-size: 2rem;
+  font-weight: 700;
+  animation: slideDown 0.6s ease-out 0.1s both;
+}
+
+.rank-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.rank-item {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .rank-item {
+  background: #1a1a2e;
+}
+
+.rank-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+}
+
+.rank-label {
+  font-size: 0.85rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.dark-mode .rank-label {
+  color: #aaa;
+}
+
+.rank-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.dark-mode .rank-value {
+  color: #fff;
+}
+
+.stats-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.cf-highlight {
+  color: #ff5500;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes countUp {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-grid,
+  .stats-grid-2,
+  .stats-grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .rating-box {
+    grid-template-columns: 1fr;
+  }
+
+  .rating-main {
+    padding-right: 0;
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+  }
+
+  .dark-mode .rating-main {
+    border-bottom-color: #444;
+  }
+
+  .rating-secondary {
+    padding-left: 0;
+    padding-top: 15px;
+  }
+
+  .card-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .platform-icon {
+    font-size: 1.5rem;
+  }
+
+  .chart-container {
+    margin: 15px 0;
+    padding: 15px;
+  }
+}
+
+/* New Styles for Enhanced Data Display */
+
+.user-info {
+  margin-left: 15px;
+  text-align: left;
+}
+
+.user-info h3,
+.user-header h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.dark-mode .user-info h3,
+.dark-mode .user-header h3 {
+  color: #fff;
+}
+
+.username {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #666;
+}
+
+.dark-mode .username {
+  color: #aaa;
+}
+
+.bio {
+  margin: 8px 0 0 0;
+  font-size: 0.9rem;
+  color: #777;
+  font-style: italic;
+  max-width: 300px;
+}
+
+.dark-mode .bio {
+  color: #999;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  font-size: 0.95rem;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dark-mode .info-item {
+  color: #aaa;
+  border-bottom-color: #444;
+}
+
+.info-item .label {
+  font-weight: 600;
+  color: #333;
+}
+
+.dark-mode .info-item .label {
+  color: #fff;
+}
+
+.info-item .value {
+  color: #667eea;
+}
+
+/* Languages Section */
+.languages-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dark-mode .languages-section {
+  border-top-color: #444;
+}
+
+.languages-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.language-tag {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.language-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.lang-name {
+  font-weight: 600;
+}
+
+.lang-count {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+/* Skills Section */
+.skills-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dark-mode .skills-section {
+  border-top-color: #444;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-tag {
+  background: #f0f0f0;
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .skill-tag {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.skill-tag:hover {
+  background: #667eea;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Recent Section */
+.recent-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dark-mode .recent-section {
+  border-top-color: #444;
+}
+
+.submission-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dark-mode .submission-item {
+  border-bottom-color: #444;
+}
+
+.submission-item:last-child {
+  border-bottom: none;
+}
+
+.sub-title {
+  font-weight: 500;
+  color: #333;
+  flex: 1;
+}
+
+.dark-mode .sub-title {
+  color: #fff;
+}
+
+.sub-status {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.sub-status.accepted {
+  background: #d4edda;
+  color: #155724;
+}
+
+.dark-mode .sub-status.accepted {
+  background: rgba(82, 196, 26, 0.2);
+  color: #52c41a;
+}
+
+.sub-status.wrong {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.dark-mode .sub-status.wrong {
+  background: rgba(245, 34, 45, 0.2);
+  color: #ff7875;
+}
+
+/* Codeforces Specific Styles */
+.cf-subtitle {
+  margin: 5px 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.dark-mode .cf-subtitle {
+  color: #aaa;
+}
+
+.difficulty-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dark-mode .difficulty-section {
+  border-top-color: #444;
+}
+
+.difficulty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 10px;
+}
+
+.difficulty-badge {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .difficulty-badge {
+  background: #1a1a2e;
+}
+
+.difficulty-badge:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+  background: #667eea;
+  color: white;
+}
+
+.difficulty-badge .letter {
+  display: block;
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.dark-mode .difficulty-badge .letter {
+  color: #aaa;
+}
+
+.difficulty-badge:hover .letter {
+  color: white;
+}
+
+.difficulty-badge .count {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.dark-mode .difficulty-badge .count {
+  color: #fff;
+}
+
+.difficulty-badge:hover .count {
+  color: white;
+}
+
+/* Verdict Section */
+.verdict-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dark-mode .verdict-section {
+  border-top-color: #444;
+}
+
+.verdict-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 12px;
+}
+
+.verdict-item {
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.verdict-item.accepted {
+  background: #d4edda;
+  color: #155724;
+}
+
+.dark-mode .verdict-item.accepted {
+  background: rgba(82, 196, 26, 0.15);
+  color: #52c41a;
+}
+
+.verdict-item.wrong {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.dark-mode .verdict-item.wrong {
+  background: rgba(245, 34, 45, 0.15);
+  color: #ff7875;
+}
+
+.verdict-item.tle {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.dark-mode .verdict-item.tle {
+  background: rgba(250, 173, 20, 0.15);
+  color: #faad14;
+}
+
+.verdict-item.error {
+  background: #f5f5f5;
+  color: #555;
+}
+
+.dark-mode .verdict-item.error {
+  background: #1a1a2e;
+  color: #aaa;
+}
+
+.verdict-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.verdict-label {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.verdict-value {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+/* Recent Contests Section */
+.recent-contests {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.dark-mode .recent-contests {
+  border-top-color: #444;
+}
+
+.contest-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+
+.dark-mode .contest-item {
+  border-bottom-color: #444;
+}
+
+.contest-item:last-child {
+  border-bottom: none;
+}
+
+.contest-item:hover {
+  transform: translateX(5px);
+}
+
+.contest-name {
+  font-weight: 500;
+  color: #333;
+  flex: 1;
+}
+
+.dark-mode .contest-name {
+  color: #fff;
+}
+
+.contest-change {
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.contest-change.up {
+  color: #52c41a;
+  background: rgba(82, 196, 26, 0.1);
+}
+
+.dark-mode .contest-change.up {
+  background: rgba(82, 196, 26, 0.2);
+}
+
+.contest-change.down {
+  color: #f5222d;
+  background: rgba(245, 34, 45, 0.1);
+}
+
+.dark-mode .contest-change.down {
+  background: rgba(245, 34, 45, 0.2);
+}
+
+/* User Header Styles */
+.user-header {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.dark-mode .user-header {
+  border-bottom-color: #444;
+}
+
+/* Acceptance Rate */
+.acceptance-rate {
+  font-size: 0.9rem;
+  margin-top: 8px;
+  opacity: 0.9;
+}
